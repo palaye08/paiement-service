@@ -1,0 +1,16 @@
+services:
+  paiement-db:
+    image: postgres:16
+    container_name: paiement-db
+    environment:
+      POSTGRES_DB: paiementdb
+      POSTGRES_USER: paiement
+      POSTGRES_PASSWORD: paiement
+    ports:
+      - "5441:5432"
+    volumes:
+      - paiement-data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  paiement-data:

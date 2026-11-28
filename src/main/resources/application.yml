@@ -1,0 +1,17 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: paiement-service
+  datasource:
+    url: jdbc:postgresql://localhost:5441/paiementdb
+    username: paiement
+    password: paiement
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
